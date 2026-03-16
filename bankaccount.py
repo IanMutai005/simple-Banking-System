@@ -12,7 +12,7 @@ class BankAccount:
 
     def deposit(self,amount):
         self.balance = self.balance + amount
-        self.getBalance()
+        print(f"\n Account '{self.name}'  has a balance of ${self.balance :.2f} \n\n Deposit complete ")
 
     def viableTransaction(self, amount):
         if self.balance >= amount :
@@ -35,7 +35,7 @@ class BankAccount:
             self.viableTransaction(amount)
             self.withdraw(amount)
             account.deposit(amount)
-            print("\n Transfer complete ✅✅✅ *********\n\n")
+            print("\n Transfer complete ✅✅✅\\n ******************\n\n")
         
         except BalanceException as error :
             print(f" \n Transfer  incomplete : {error}")
